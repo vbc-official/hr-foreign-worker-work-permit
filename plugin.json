@@ -1,0 +1,17 @@
+{
+  "name": "hr-foreign-worker-work-permit",
+  "displayName": "Thủ tục cấp Giấy phép lao động (Work Permit) và miễn giấy phép",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hr-foreign-worker-work-permit",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thủ tục cấp Giấy phép lao động (Work Permit) và miễn giấy phép - quy trình xin chấp thuận nhu cầu sử dụng lao động nước ngoài | AI Skill Nhân sự & BHXH",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hr-foreign-worker-work-permit cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hr-foreign-worker-work-permit"
+  ]
+}
